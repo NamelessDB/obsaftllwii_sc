@@ -1,5 +1,5 @@
 # obsaftllwii_sc
-Source code for Obscure 2 Aftermath, 3% documented for the Nintendo Wii version
+Source code for Obscure 2 Aftermath, 4% documented for the Nintendo Wii version
 
 # If you want to know how to install extensions in Ghidra, you can visit my repository at the following link:
 https://github.com/NamelessDB/dbzsg_sc
